@@ -2,10 +2,10 @@
 
 I find Arabic text bugs in other people's software and leave a test that proves them.
 
-**[arabic-shaping-conformance](https://github.com/muradpasha2003/arabic-shaping-conformance)** ·
-**[harf](https://github.com/muradpasha2003/harf)** ·
-**[arabic-text-defects](https://github.com/muradpasha2003/arabic-text-defects)** ·
-**[InternPilot](https://github.com/muradpasha2003/internpilot)**
+**[arabic-shaping-conformance](https://github.com/divan-eg/arabic-shaping-conformance)** ·
+**[harf](https://github.com/divan-eg/harf)** ·
+**[arabic-text-defects](https://github.com/divan-eg/arabic-text-defects)** ·
+**[InternPilot](https://github.com/divan-eg/internpilot)**
 
 Most renderers paint one code point at a time, so Arabic has to be shaped before they ever see it:
 letters joined into their Unicode presentation forms, and one line put into visual order. The part
@@ -49,7 +49,7 @@ paragraph with no characters removed by rule X9. Compared on resolved embedding 
 (`libicuuc.so.70`, the build the weekly run pins by running on ubuntu-22.04) misses 7, bidi-js
 1.1.0 misses 0, and python-bidi 0.6.12 on its Python path misses 14,532. A mismatch is a
 disagreement with Unicode's file, not automatically a bug, and the table names the exact path
-measured: [bidi/RESULTS.md](https://github.com/muradpasha2003/arabic-shaping-conformance/blob/main/bidi/RESULTS.md).
+measured: [bidi/RESULTS.md](https://github.com/divan-eg/arabic-shaping-conformance/blob/main/bidi/RESULTS.md).
 
 ## harf
 
@@ -60,13 +60,13 @@ it exists so the vectors had something to be right against.
 
 ## The log
 
-[arabic-text-defects](https://github.com/muradpasha2003/arabic-text-defects) holds the write-ups, one file each: the symptom in a sentence, the smallest case anyone can run, the root cause, and what the maintainer did with it. 20 entries so far: 9 merged upstream, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn after I found the code was right, 2 still open, and 1 reproduced without filing. The duplicates and the withdrawn ones stay in the log, because a defect I was wrong about is still a thing I learned.
+[arabic-text-defects](https://github.com/divan-eg/arabic-text-defects) holds the write-ups, one file each: the symptom in a sentence, the smallest case anyone can run, the root cause, and what the maintainer did with it. 20 entries so far: 9 merged upstream, 3 closed as duplicates, 1 closed with the maintainer ruling the code correct, 4 withdrawn after I found the code was right, 2 still open, and 1 reproduced without filing. The duplicates and the withdrawn ones stay in the log, because a defect I was wrong about is still a thing I learned.
 
 ## InternPilot
 
-[InternPilot](https://github.com/muradpasha2003/internpilot) is the same habit pointed at a different problem: paste an internship posting and it says what could be checked about it and what could not, before an Egyptian student sends a CV. [Live here](https://muradpasha2003.github.io/internpilot/). No account and no backend of ours; the checks call public sources, and a page that blocks a direct read is fetched through a public text reader, so the posting you paste goes to that reader.
+[InternPilot](https://github.com/divan-eg/internpilot) is the same habit pointed at a different problem: paste an internship posting and it says what could be checked about it and what could not, before an Egyptian student sends a CV. [Live here](https://divan-eg.github.io/internpilot/). No account and no backend of ours; the checks call public sources, and a page that blocks a direct read is fetched through a public text reader, so the posting you paste goes to that reader.
 
 ## Start here
 
 Run the vectors against your own Arabic code:
-**[arabic-shaping-conformance](https://github.com/muradpasha2003/arabic-shaping-conformance)**
+**[arabic-shaping-conformance](https://github.com/divan-eg/arabic-shaping-conformance)**
